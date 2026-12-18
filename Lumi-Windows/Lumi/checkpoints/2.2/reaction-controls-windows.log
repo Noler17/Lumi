@@ -1,0 +1,24 @@
+PASS  Backdrop starts focused
+PASS  Lumi opens a visible window
+PASS  Calibration and launch preserve foreground focus
+OBSERVED  Windows DPI 144, work 0 0 2560 1528, client 192 192
+PASS  Windows reports DPI 144
+PASS  A 128-logical-pixel overlay has the expected native dimensions
+PASS  Lumi accepts keyboard focus
+PASS  Reduced-motion drag reaches the top-left work-area corner
+PASS  Gentle speech is visible at the screen edge
+PASS  A heart is visible in reduced motion
+PASS  The rapid reaction switches to a static zigzag
+PASS  The speech bubble clears after its deadline
+Needs: 20 75 80 50
+Reaction: Hi there!
+Needs: 20 75 80 51
+Reaction: Hi there!
+Reaction: Hi there!
+Reaction: A little space, please!
+Reaction cleared.
+Closed after 286 frames.
+PASS  Exactly the fourth completed pet action triggers annoyance
+PASS  Rapid clicks award no repeat affection
+PASS  Alt+F4 exits cleanly after the reactions
+

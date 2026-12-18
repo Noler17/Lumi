@@ -1,0 +1,2 @@
+PASS simulated reaction thresholds, priority, cooldown and click window.
+PASS identical idle samples: naps 28 vs 6, food requests 26 vs 6.

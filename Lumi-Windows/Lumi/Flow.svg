@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="830" viewBox="0 0 1000 830">
+<defs><marker id="tip" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#584781"/></marker></defs>
+<rect width="100%" height="100%" fill="#faf9ff"/>
+<g text-anchor="middle" font-family="Segoe UI, sans-serif" fill="#312551" font-size="17">
+<text x="500" y="42" font-size="26" font-weight="bold">Lumi   /   Windows frame loop</text>
+<rect x="122" y="64" width="356" height="72" rx="16" fill="#e6e0ff"/><text x="300" y="95" font-weight="bold">Open window • load validated stats</text><text x="300" y="119">Backup or defaults if needed</text>
+<rect x="122" y="164" width="356" height="72" rx="16" fill="#e6e0ff"/><text x="300" y="195" font-weight="bold">Read time and input</text><text x="300" y="219">Exit requested?</text>
+<rect x="122" y="284" width="356" height="72" rx="16" fill="#e6e0ff"/><text x="300" y="315" font-weight="bold">Route input to one screen</text><text x="300" y="339">Recognize drag, pause or action</text>
+<rect x="122" y="394" width="356" height="72" rx="16" fill="#e6e0ff"/><text x="300" y="425" font-weight="bold">Tick needs • commit care or result once</text><text x="300" y="449">Care → exhaustion → reaction → roam</text>
+<rect x="122" y="504" width="356" height="72" rx="16" fill="#e6e0ff"/><text x="300" y="535" font-weight="bold">Clamp to work area • draw frame</text><text x="300" y="559">Autosave due?</text>
+<rect x="582" y="164" width="356" height="72" rx="16" fill="#cdf4ec"/><text x="760" y="195" font-weight="bold">Freeze • quit unfinished round once</text><text x="760" y="219">Capture exit stats</text>
+<rect x="582" y="314" width="356" height="72" rx="16" fill="#cdf4ec"/><text x="760" y="345" font-weight="bold">Write snapshot</text><text x="760" y="369">Keep autosave or exit reason</text>
+<rect x="582" y="444" width="356" height="72" rx="16" fill="#ffe3d5"/><text x="760" y="475" font-weight="bold">Save failed • freeze and draw warning</text><text x="760" y="499">Retry or continue without saving</text>
+<rect x="582" y="614" width="356" height="72" rx="16" fill="#cdf4ec"/><text x="760" y="645" font-weight="bold">Saved or explicitly skipped</text><text x="760" y="669">Exit pending?</text>
+<rect x="582" y="734" width="356" height="72" rx="16" fill="#cdf4ec"/><text x="760" y="765" font-weight="bold">Close window</text><text x="760" y="789"></text>
+<g stroke="#584781" stroke-width="2" marker-end="url(#tip)" fill="none">
+<path d="M300 136V164"/>
+<path d="M300 236V284"/>
+<path d="M300 356V394"/>
+<path d="M300 466V504"/>
+<path d="M478 200H582"/>
+<path d="M760 236V314"/>
+<path d="M478 540H503V350H582"/>
+<path d="M760 386V444"/>
+<path d="M938 480H975V350H938"/>
+<path d="M582 370H545V650H582"/>
+<path d="M760 516V614"/>
+<path d="M760 686V734"/>
+<path d="M582 670H50V200H122"/>
+<path d="M300 576V670H50V200H122"/>
+</g>
+<g font-size="15"><text x="530" y="190">Yes</text>
+<text x="326" y="264">No</text>
+<text x="477" y="521">Yes</text>
+<text x="790" y="421">Failed</text>
+<text x="947" y="425">Retry</text>
+<text x="571" y="565">Saved</text>
+<text x="828" y="562">Skip</text>
+<text x="790" y="714">Yes</text>
+<text x="390" y="655">No • next frame</text>
+<text x="328" y="617">No</text>
+<text x="348" y="742">Pause skips simulation. Retry repeats only the write.</text>
+<text x="348" y="770">Skip resumes autosave callers or exits without saving.</text></g></g></svg>

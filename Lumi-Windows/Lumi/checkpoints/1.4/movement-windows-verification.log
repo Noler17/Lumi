@@ -1,0 +1,22 @@
+PASS  Backdrop starts focused
+PASS  Lumi opens a visible window
+PASS  Calibration and launch preserve foreground focus
+OBSERVED  Windows DPI 144, work 0 0 2560 1528, client 192 192
+PASS  Windows reports DPI 144
+PASS  A 128-logical-pixel overlay has the expected native dimensions
+PASS  Lumi moves its actual desktop window
+PASS  Hover holds the actual window still
+PASS  The eye changes during a blink while the window stays still
+PASS  Reduced motion holds the window still away from the pointer
+PASS  Dragging in reduced motion still reaches a work-area corner
+PASS  Travel away from the corner is followed by a visible rest
+Activity: walk.
+Reduced motion: on.
+Drag began at 1019.02 logical pixels.
+Reduced motion: off.
+Turned at a work-area edge.
+Activity: rest.
+Closed after 520 frames.
+PASS  Travel hits a boundary and turns
+PASS  Escape exits cleanly after motion
+

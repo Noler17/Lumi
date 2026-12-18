@@ -1,0 +1,7 @@
+PASS  Live release process is visible
+PASS  Initial Windows DPI is 96
+READY  waiting for real Windows DPI 144
+PASS  Windows changed the live window to DPI 144
+PASS  The existing pet recalculates physical size and work-area bounds without restart
+Display updated: 0 0 2560 1528, scale 1.50.
+PASS  The program reports a new calibration and exits cleanly

@@ -1,0 +1,69 @@
+PASS  idle release instance is visible
+PASS  idle instance can be configured with real input
+PASS  sleep release instance is visible
+PASS  sleep instance can be configured with real input
+PASS  game release instance is visible
+PASS  game instance can be configured with real input
+PASS  The game instance opens Menu
+PASS  The game instance opens the selector
+PASS  The game instance opens Memory Match
+Sampling three real, visible Windows processes for five minutes in parallel.
+CPU is reported as a percentage of one logical processor.
+Parameter 'NoTypeInformation' is obsolete. This parameter is obsolete and has no effect. The default behavior is to not include type information. Use -IncludeTypeInformation to include type information.
+"idle","0","0","","74.25","60.71"
+Parameter 'NoTypeInformation' is obsolete. This parameter is obsolete and has no effect. The default behavior is to not include type information. Use -IncludeTypeInformation to include type information.
+"sleep","0","0.07","","132.23","128.21"
+Parameter 'NoTypeInformation' is obsolete. This parameter is obsolete and has no effect. The default behavior is to not include type information. Use -IncludeTypeInformation to include type information.
+"game","0","0.08","","133.74","168.2"
+Parameter 'NoTypeInformation' is obsolete. This parameter is obsolete and has no effect. The default behavior is to not include type information. Use -IncludeTypeInformation to include type information.
+Parameter 'NoTypeInformation' is obsolete. This parameter is obsolete and has no effect. The default behavior is to not include type information. Use -IncludeTypeInformation to include type information.
+"idle","1","60.14","8.89","73.59","59.59"
+Parameter 'NoTypeInformation' is obsolete. This parameter is obsolete and has no effect. The default behavior is to not include type information. Use -IncludeTypeInformation to include type information.
+"sleep","1","60.16","9.57","132.58","112.49"
+Parameter 'NoTypeInformation' is obsolete. This parameter is obsolete and has no effect. The default behavior is to not include type information. Use -IncludeTypeInformation to include type information.
+"game","1","60.17","8.97","132.16","116.27"
+Parameter 'NoTypeInformation' is obsolete. This parameter is obsolete and has no effect. The default behavior is to not include type information. Use -IncludeTypeInformation to include type information.
+Parameter 'NoTypeInformation' is obsolete. This parameter is obsolete and has no effect. The default behavior is to not include type information. Use -IncludeTypeInformation to include type information.
+"idle","2","120.02","8.85","73.57","59.68"
+Parameter 'NoTypeInformation' is obsolete. This parameter is obsolete and has no effect. The default behavior is to not include type information. Use -IncludeTypeInformation to include type information.
+"sleep","2","120.03","8.82","132.54","112.59"
+Parameter 'NoTypeInformation' is obsolete. This parameter is obsolete and has no effect. The default behavior is to not include type information. Use -IncludeTypeInformation to include type information.
+"game","2","120.04","9.47","132.18","116.39"
+Parameter 'NoTypeInformation' is obsolete. This parameter is obsolete and has no effect. The default behavior is to not include type information. Use -IncludeTypeInformation to include type information.
+Parameter 'NoTypeInformation' is obsolete. This parameter is obsolete and has no effect. The default behavior is to not include type information. Use -IncludeTypeInformation to include type information.
+"idle","3","180.07","9.44","73.44","59.39"
+Parameter 'NoTypeInformation' is obsolete. This parameter is obsolete and has no effect. The default behavior is to not include type information. Use -IncludeTypeInformation to include type information.
+"sleep","3","180.09","9.05","132.38","112.24"
+Parameter 'NoTypeInformation' is obsolete. This parameter is obsolete and has no effect. The default behavior is to not include type information. Use -IncludeTypeInformation to include type information.
+"game","3","180.11","8.97","132.07","116.36"
+Parameter 'NoTypeInformation' is obsolete. This parameter is obsolete and has no effect. The default behavior is to not include type information. Use -IncludeTypeInformation to include type information.
+Parameter 'NoTypeInformation' is obsolete. This parameter is obsolete and has no effect. The default behavior is to not include type information. Use -IncludeTypeInformation to include type information.
+"idle","4","240.12","9.16","74.05","60.23"
+Parameter 'NoTypeInformation' is obsolete. This parameter is obsolete and has no effect. The default behavior is to not include type information. Use -IncludeTypeInformation to include type information.
+"sleep","4","240.15","8.74","132.57","112.57"
+Parameter 'NoTypeInformation' is obsolete. This parameter is obsolete and has no effect. The default behavior is to not include type information. Use -IncludeTypeInformation to include type information.
+"game","4","240.16","8.82","132.13","116.46"
+Parameter 'NoTypeInformation' is obsolete. This parameter is obsolete and has no effect. The default behavior is to not include type information. Use -IncludeTypeInformation to include type information.
+Parameter 'NoTypeInformation' is obsolete. This parameter is obsolete and has no effect. The default behavior is to not include type information. Use -IncludeTypeInformation to include type information.
+"idle","5","300.2","9.13","74.29","60.42"
+Parameter 'NoTypeInformation' is obsolete. This parameter is obsolete and has no effect. The default behavior is to not include type information. Use -IncludeTypeInformation to include type information.
+"sleep","5","300.21","9.08","132.85","112.73"
+Parameter 'NoTypeInformation' is obsolete. This parameter is obsolete and has no effect. The default behavior is to not include type information. Use -IncludeTypeInformation to include type information.
+"game","5","300.23","9.05","132.38","116.62"
+Parameter 'NoTypeInformation' is obsolete. This parameter is obsolete and has no effect. The default behavior is to not include type information. Use -IncludeTypeInformation to include type information.
+PASS  idle peak minute CPU 9.44% of one core
+PASS  idle private memory change -0.29 MiB without sustained growth
+PASS  idle wrote a real five-minute autosave before exit
+PASS  idle reports its timer write and a clean exit
+PASS  Idle scenario processed gentle particles before measuring
+PASS  Idle scenario processed repeated rapid sparks before measuring
+PASS  sleep peak minute CPU 9.57% of one core
+PASS  sleep private memory change -15.48 MiB without sustained growth
+PASS  sleep wrote a real five-minute autosave before exit
+PASS  sleep reports its timer write and a clean exit
+PASS  Sleep scenario was observed asleep
+PASS  game peak minute CPU 9.47% of one core
+PASS  game private memory change -51.58 MiB without sustained growth
+PASS  game wrote a real five-minute autosave before exit
+PASS  game reports its timer write and a clean exit
+PASS  Game scenario kept an active Memory round with a revealed card

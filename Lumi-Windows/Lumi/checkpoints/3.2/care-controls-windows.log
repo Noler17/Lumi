@@ -1,0 +1,42 @@
+PASS  Backdrop starts focused
+PASS  Lumi opens a visible window
+PASS  Calibration and launch preserve foreground focus
+OBSERVED  Windows DPI 144, work 0 0 2560 1528, client 192 192
+PASS  Windows reports DPI 144
+PASS  A 128-logical-pixel overlay has the expected native dimensions
+PASS  Lumi accepts keyboard focus
+PASS  Feed displays static leaves with reduced motion
+PASS  Competing care and Games are skipped while feeding
+PASS  Play displays its static star with reduced motion
+Needs: 20 75 80 50
+Screen: Menu
+Screen: Pet
+Care: Munch...
+Needs: 0 75 80 52
+Needs: 0 75 80 52
+Screen: Menu
+Screen: Stats
+Needs: 0 75 80 52
+Screen: Menu
+Screen: Pet
+Care: Already full
+Needs: 0 75 80 52
+Screen: Menu
+Screen: Pet
+Care: Catch the star!
+Needs: 0 90 70 55
+Needs: 0 90 70 55
+Screen: Menu
+Screen: Pet
+Care: Good night
+Needs: 0 90 70 55
+Screen: Menu
+Screen: Pet
+Care: Already asleep
+Needs: 0 90 70 55
+Screen: Menu
+Closed after 448 frames.
+PASS  Care actions and refusals are delivered in the expected order, once each
+PASS  Feed and Play apply the expected four stat values
+PASS  Menu Exit works while Lumi is asleep
+

@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run Lumi in terminal",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/Lumi-Terminal.exe",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        }
+    ]
+}

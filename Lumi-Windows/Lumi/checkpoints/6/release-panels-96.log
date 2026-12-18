@@ -1,0 +1,52 @@
+PASS  Backdrop starts focused
+PASS  Lumi opens a visible window
+PASS  Calibration and launch preserve foreground focus
+OBSERVED  Windows DPI 96, work 0 0 2560 1552, client 128 128
+PASS  Windows reports DPI 96
+PASS  A 128-logical-pixel overlay has the expected native dimensions
+PASS  Focused Lumi receives release controls
+PASS  Top Left exact pet origin
+PASS  Top Left pet has keyboard focus
+PASS  Top Left spell stays in the pet window
+PASS  Top Left panel is within the work area
+PASS  Top Left Tic-Tac-Toe retains the tested panel bounds
+PASS  Top Left Guess the Number retains the tested panel bounds
+PASS  Top Left Rock-Paper-Scissors retains the tested panel bounds
+PASS  Top Left Memory Match retains the tested panel bounds
+PASS  Top Left return restores the pet exactly
+PASS  Bottom Left exact pet origin
+PASS  Bottom Left pet has keyboard focus
+PASS  Bottom Left spell stays in the pet window
+PASS  Bottom Left panel is within the work area
+PASS  Bottom Left Tic-Tac-Toe retains the tested panel bounds
+PASS  Bottom Left Guess the Number retains the tested panel bounds
+PASS  Bottom Left Rock-Paper-Scissors retains the tested panel bounds
+PASS  Bottom Left Memory Match retains the tested panel bounds
+PASS  Bottom Left return restores the pet exactly
+PASS  Top Right exact pet origin
+PASS  Top Right pet has keyboard focus
+PASS  Top Right spell stays in the pet window
+PASS  Top Right panel is within the work area
+PASS  Top Right Tic-Tac-Toe retains the tested panel bounds
+PASS  Top Right Guess the Number retains the tested panel bounds
+PASS  Top Right Rock-Paper-Scissors retains the tested panel bounds
+PASS  Top Right Memory Match retains the tested panel bounds
+PASS  Top Right return restores the pet exactly
+PASS  Bottom Right exact pet origin
+PASS  Bottom Right pet has keyboard focus
+PASS  Bottom Right spell stays in the pet window
+PASS  Bottom Right panel is within the work area
+PASS  Bottom Right Tic-Tac-Toe retains the tested panel bounds
+PASS  Bottom Right Guess the Number retains the tested panel bounds
+PASS  Bottom Right Rock-Paper-Scissors retains the tested panel bounds
+PASS  Bottom Right Memory Match retains the tested panel bounds
+PASS  Bottom Right return restores the pet exactly
+PASS  Bottom-right pet is focused before attempting to close
+PASS  The save warning fits at the bottom-right corner with the same button sizes
+PASS  Stats actually opened at all four corners
+PASS  Games actually opened at all four corners
+PASS  Tic-Tac-Toe actually opened at all four corners
+PASS  Guess the Number actually opened at all four corners
+PASS  Rock-Paper-Scissors actually opened at all four corners
+PASS  Memory Match actually opened at all four corners
+PASS  The release exits successfully after the corner tests

@@ -1,0 +1,34 @@
+PASS  Backdrop starts focused
+PASS  Lumi opens a visible window
+PASS  Calibration and launch preserve foreground focus
+OBSERVED  Windows DPI 144, work 0 0 2560 1528, client 192 192
+PASS  Windows reports DPI 144
+PASS  A 128-logical-pixel overlay has the expected native dimensions
+OBSERVED  margin delivered focus to Lumi: True
+OBSERVED  margin/cutout/mint = FFF0F2FA/FFF0F2FA/FF9AF5DA
+PASS  Transparency and scaled crescent render
+PASS  4 logical pixels do not move the window
+PASS  At the first physical pixel at or above 5 logical pixels, the window moves
+PASS  Returning to the press coordinate returns the window
+PASS  Alt+Tab takes focus away while a press is pending
+PASS  Top Left corner at 0,0, expected 0,0
+PASS  Bottom Left corner at 0,1336, expected 0,1336
+PASS  Top Right corner at 2368,0, expected 2368,0
+PASS  Bottom Right corner at 2368,1336, expected 2368,1336
+
+raylib 6.2, display 2560 x 1600, window scale 1.50 x 1.50
+Work area: 0 0 2560 1528; client: 192 192
+Completed pet clicks: 1
+Drag began at 5.33 logical pixels.
+Gesture cancelled on focus loss.
+Drag began at 971.55 logical pixels.
+Drag began at 1002.72 logical pixels.
+Drag began at 1921.88 logical pixels.
+Drag began at 1005.97 logical pixels.
+Closed after 268 frames.
+PASS  Raylib work-area probe matches the native primary work rectangle
+PASS  Only the 4-pixel inside release counts, even after margin, outside release, focus loss and drag
+PASS  The threshold and four corner gestures each begin one drag
+PASS  Focus loss cancels the pressed gesture
+PASS  Escape exits cleanly after the input tests
+

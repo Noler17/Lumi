@@ -1,0 +1,33 @@
+PASS  Backdrop starts focused
+PASS  Lumi opens a visible window
+PASS  Calibration and launch preserve foreground focus
+OBSERVED  Windows DPI 144, work 0 0 2560 1528, client 192 192
+PASS  Windows reports DPI 144
+PASS  A 128-logical-pixel overlay has the expected native dimensions
+PASS  Lumi accepts keyboard focus
+Needs: 20 75 80 50
+Screen: Menu
+Screen: Games
+Screen: Menu
+Screen: Stats
+Needs: 20 75 80 50
+Screen: Menu
+Screen: Games
+Screen: Tic-Tac-Toe
+Round: Quit
+Needs: 20 73 80 50
+Screen: Games
+Needs: 20 73 80 50
+Screen: Menu
+Screen: Stats
+Needs: 20 73 80 50
+Screen: Menu
+Screen: Games
+Screen: Tic-Tac-Toe
+Round: Quit
+Needs: 20 71 80 50
+Closed after 131 frames.
+PASS  Backing out of the selector leaves happiness unchanged
+PASS  Esc and Alt+F4 each charge one two-point quit penalty for separate rounds
+PASS  Alt+F4 exits with code zero after scoring
+

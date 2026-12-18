@@ -1,0 +1,27 @@
+PASS  Backdrop starts focused
+PASS  Lumi opens a visible window
+PASS  Calibration and launch preserve foreground focus
+OBSERVED  Windows DPI 144, work 0 0 2560 1528, client 192 192
+PASS  Windows reports DPI 144
+PASS  A 128-logical-pixel overlay has the expected native dimensions
+PASS  Clicked fox accepts keyboard focus
+PASS  idle-light shows the mint wing
+PASS  idle-light shows a tall ear
+PASS  idle-light shows the crescent
+PASS  idle-light preserves both paw positions
+PASS  blink-light shows the mint wing
+PASS  blink-light shows a tall ear
+PASS  blink-light shows the crescent
+PASS  blink-light preserves both paw positions
+PASS  walking-right shows the mint wing
+PASS  walking-right shows a tall ear
+PASS  walking-left shows the mint wing
+PASS  walking-left shows a tall ear
+PASS  sleep-dark shows the mint wing
+PASS  sleep-dark shows a tall ear
+PASS  idle-dark shows the mint wing
+PASS  idle-dark shows a tall ear
+PASS  idle-dark shows the crescent
+PASS  idle-dark preserves both paw positions
+PASS  Escape exits cleanly after drawing
+

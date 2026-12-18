@@ -1,0 +1,4 @@
+PASS Tic-Tac-Toe: eight lines, occupied, AI, last-cell win, draw, loss and replay.
+PASS Guess: hint edges, invalid inputs, 1 and 100, attempt seven win/loss and replay.
+PASS Rock-Paper-Scissors: nine combinations and all shared outcomes.
+PASS Memory: eight pairs, duplicate and matched cards, mismatch lock, quit, replay and turn twenty.

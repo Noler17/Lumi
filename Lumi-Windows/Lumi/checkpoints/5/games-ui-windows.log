@@ -1,0 +1,76 @@
+PASS  Backdrop starts focused
+PASS  Lumi opens a visible window
+PASS  Calibration and launch preserve foreground focus
+OBSERVED  Windows DPI 144, work 0 0 2560 1528, client 192 192
+PASS  Windows reports DPI 144
+PASS  A 128-logical-pixel overlay has the expected native dimensions
+PASS  Lumi accepts keyboard focus
+PASS  Guess keyboard play reaches Replay with visible focus
+PASS  A held Rock choice reaches one result without replaying
+PASS  Memory keyboard play matches eight pairs and shows Replay
+Needs: 20 75 80 50
+Screen: Menu
+Screen: Games
+Screen: Guess the Number
+Guess: invalid.
+Guess: attempt 1.
+Guess: attempt 2.
+Guess: attempt 3.
+Guess: attempt 4.
+Guess: attempt 5.
+Guess: attempt 6.
+Guess: attempt 7.
+Round: Win
+Needs: 20 85 80 50
+Needs: 20 85 80 50
+Screen: Guess the Number
+Round: Quit
+Needs: 20 83 80 50
+Screen: Games
+Needs: 20 83 80 50
+Screen: Rock-Paper-Scissors
+Hands: 0 1.
+Round: Loss
+Needs: 20 80 80 50
+Needs: 20 80 80 50
+Screen: Rock-Paper-Scissors
+Hands: 1 2.
+Round: Loss
+Needs: 20 77 80 50
+Needs: 20 77 80 50
+Screen: Games
+Screen: Memory Match
+Memory: card 0, turns 0.
+Memory: card 2, turns 1.
+Round: Quit
+Needs: 20 75 80 50
+Screen: Games
+Needs: 20 75 80 50
+Screen: Memory Match
+Memory: card 0, turns 0.
+Memory: card 1, turns 1.
+Memory: card 2, turns 1.
+Memory: card 3, turns 2.
+Memory: card 4, turns 2.
+Memory: card 5, turns 3.
+Memory: card 6, turns 3.
+Memory: card 7, turns 4.
+Memory: card 8, turns 4.
+Memory: card 9, turns 5.
+Memory: card 10, turns 5.
+Memory: card 11, turns 6.
+Memory: card 12, turns 6.
+Memory: card 13, turns 7.
+Memory: card 14, turns 7.
+Memory: card 15, turns 8.
+Round: Win
+Needs: 20 85 80 50
+Needs: 20 85 80 50
+Screen: Games
+Closed after 635 frames.
+PASS  Invalid Guess input costs no attempt and the seventh valid guess wins
+PASS  The held choice and the replay each select just one opponent move
+PASS  Duplicate and mismatch-delay clicks spend no turn and Back quits
+PASS  Eight matched Memory pairs win
+PASS  Alt+F4 exits cleanly after all games
+

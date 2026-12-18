@@ -1,0 +1,12 @@
+PASS  Backdrop starts focused
+PASS  Lumi opens a visible window
+PASS  Calibration and launch preserve foreground focus
+OBSERVED  Windows DPI 144, work 0 0 2560 1528, client 192 192
+PASS  Windows reports DPI 144
+PASS  A 128-logical-pixel overlay has the expected native dimensions
+PASS  Lumi accepts keyboard focus
+PASS  Affection at least 75 displays the additional leaves
+PASS  Zero-energy Lumi finishes chewing before raising the sleep shield
+PASS  The shield appears after chewing finishes
+PASS  One accepted bite clamps hunger and awards affection once at zero energy
+

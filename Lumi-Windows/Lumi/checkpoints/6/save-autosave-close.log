@@ -1,0 +1,58 @@
+INFO: Initializing raylib 6.2
+INFO: Platform backend: DESKTOP (GLFW)
+INFO: Supported raylib modules:
+INFO:     > rcore:..... loaded (mandatory)
+INFO:     > rlgl:...... loaded (mandatory)
+INFO:     > rshapes:... loaded (optional)
+INFO:     > rtextures:. loaded (optional)
+INFO:     > rtext:..... loaded (optional)
+INFO:     > rmodels:... loaded (optional)
+INFO:     > raudio:.... loaded (optional)
+INFO: DISPLAY: Device initialized successfully (HighDPI)
+INFO:     > Display size: 2560 x 1600
+INFO:     > Screen size:  128 x 128
+INFO:     > Render size:  192 x 192
+INFO:     > Viewport offsets: 0, 0
+INFO: GLAD: OpenGL extensions loaded successfully
+INFO: GL: Supported extensions count: 404
+INFO: GL: OpenGL device information:
+INFO:     > Vendor:   NVIDIA Corporation
+INFO:     > Renderer: NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2
+INFO:     > Version:  3.3.0 NVIDIA 610.62
+INFO:     > GLSL:     3.30 NVIDIA via Cg compiler
+INFO: GL: VAO extension detected, VAO functions loaded successfully
+INFO: GL: NPOT textures extension detected, full NPOT textures supported
+INFO: GL: DXT compressed textures supported
+INFO: GL: ETC2/EAC compressed textures supported
+INFO: PLATFORM: DESKTOP (GLFW - Win32): Initialized successfully
+INFO: TEXTURE: [ID 1] Texture loaded successfully (1x1 | R8G8B8A8 | 1 mipmaps)
+INFO: TEXTURE: [ID 1] Default texture loaded successfully
+INFO: SHADER: [ID 1] Vertex shader compiled successfully
+INFO: SHADER: [ID 2] Fragment shader compiled successfully
+INFO: SHADER: [ID 3] Program shader loaded successfully
+INFO: SHADER: [ID 3] Default shader loaded successfully
+INFO: RLGL: Render batch vertex buffers loaded successfully in RAM (CPU)
+INFO: RLGL: Render batch vertex buffers loaded successfully in VRAM (GPU)
+INFO: RLGL: Default OpenGL state initialized successfully
+INFO: TEXTURE: [ID 2] Texture loaded successfully (128x128 | GRAY_ALPHA | 1 mipmaps)
+INFO: FONT: Default font loaded successfully (224 glyphs)
+INFO: SYSTEM: Working Directory: C:\Users\NOOHH\OneDrive\Documents\ChatGPT\System pet c program project\Lumi-Windows\Lumi\checkpoints\6
+INFO: GLFW: Selected monitor: [0] Generic PnP Monitor
+INFO: GLFW: Selected monitor: [0] Generic PnP Monitor
+INFO: GLFW: Selected monitor: [0] Generic PnP Monitor
+INFO: GLFW: Selected monitor: [0] Generic PnP Monitor
+INFO: TIMER: Target time per frame: 16.667 milliseconds
+raylib 6.2, display 2560 x 1600, window scale 1.50 x 1.50
+Work area: 0 0 2560 1528; client: 192 192
+Load: primary.
+Needs: 80 70 80 50
+Save failed: autosave.
+Screen: Save problem
+Save failed: exit.
+Save skipped.
+INFO: TEXTURE: [ID 2] Unloaded texture data from VRAM (GPU)
+INFO: SHADER: [ID 3] Default shader unloaded successfully
+INFO: TEXTURE: [ID 1] Default texture unloaded successfully
+INFO: Window closed successfully
+Closed after 131 frames.
+

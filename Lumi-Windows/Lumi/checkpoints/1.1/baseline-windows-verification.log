@@ -1,0 +1,20 @@
+Actual Windows desktop checks, mode Baseline
+PASS  The ordinary backdrop has keyboard focus
+PASS  escape run opens its own native window
+PASS  The native window is visible
+OBSERVED  client origin 893,593, frame 890,556, fixture origin 800,461
+PASS  Ordinary window has a decorated 640 x 360 client area
+PASS  Lumi can receive keyboard focus when clicked
+PASS  Ordinary window displays the original mint and opaque purple pixels
+PASS  escape returns code 0 after drawing frames
+raylib 6.2, display 2560 x 1600, window scale 1.00 x 1.00
+Closed after 68 frames.
+PASS  window-close run opens its own native window
+PASS  The native window is visible
+OBSERVED  client origin 893,593, frame 890,556, fixture origin 800,461
+PASS  Ordinary window has a decorated 640 x 360 client area
+PASS  Lumi can receive keyboard focus when clicked
+OBSERVED  close button bounds 1463,557,1534,593
+PASS  window-close returns code 0 after drawing frames
+raylib 6.2, display 2560 x 1600, window scale 1.00 x 1.00
+Closed after 63 frames.

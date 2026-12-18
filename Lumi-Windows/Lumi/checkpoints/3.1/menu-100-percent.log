@@ -1,0 +1,29 @@
+PASS  Backdrop starts focused
+PASS  Lumi opens a visible window
+PASS  Calibration and launch preserve foreground focus
+OBSERVED  Windows DPI 96, work 0 0 2560 1552, client 128 128
+PASS  Windows reports DPI 96
+PASS  A 128-logical-pixel overlay has the expected native dimensions
+PASS  Lumi accepts keyboard focus
+PASS  Right press opens the menu panel
+PASS  Show Stats has a visible focus marker and the opening click triggers no item
+PASS  Shift+Tab wraps to Exit and skips disabled items
+PASS  Alt+Tab removes focus while a menu button is pressed
+PASS  Escape closes Menu and restores the exact pet position
+PASS  Top Left pet is at the expected corner
+PASS  Top Left menu fits inside the work area
+PASS  Top Left nested Back restores both coordinates
+PASS  Bottom Left pet is at the expected corner
+PASS  Bottom Left menu fits inside the work area
+PASS  Bottom Left nested Back restores both coordinates
+PASS  Top Right pet is at the expected corner
+PASS  Top Right menu fits inside the work area
+PASS  Top Right nested Back restores both coordinates
+PASS  Bottom Right pet is at the expected corner
+PASS  Bottom Right menu fits inside the work area
+PASS  Bottom Right nested Back restores both coordinates
+OBSERVED  Menu, Stats, Menu, Pet, Menu, Stats, Menu, Pet, Menu, Stats, Menu, Pet, Menu, Stats, Menu, Pet, Menu, Stats, Menu, Pet
+PASS  Opening, keyboard, mouse and nested Back each perform one expected action
+PASS  The forced sleeping state is confirmed before opening the menu
+PASS  Alt+F4 exits after menu navigation
+

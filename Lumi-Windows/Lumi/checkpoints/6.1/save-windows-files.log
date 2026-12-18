@@ -1,0 +1,1 @@
+PASS Windows files: first run, exact round trip, eight malformed fixtures, backup, interrupted promotion, changed writer, future format and two actual sharing failures followed by retry.

@@ -1,0 +1,11 @@
+PASS  Stats native visits: 4
+PASS  Games native visits: 20
+PASS  Tic-Tac-Toe native visits: 4
+PASS  Guess the Number native visits: 4
+PASS  Rock-Paper-Scissors native visits: 4
+PASS  Memory Match native visits: 4
+PASS  Top Left panel fit and exact pet restoration
+PASS  Bottom Left panel fit and exact pet restoration
+PASS  Top Right panel fit and exact pet restoration
+PASS  Bottom Right panel fit and exact pet restoration
+PASS  Bottom-right save warning opened, fit the work area and saved after Retry.

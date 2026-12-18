@@ -1,0 +1,33 @@
+PASS  new opens
+PASS  Lumi accepts keyboard focus
+PASS  First launch uses defaults and saves the exact Feed result
+PASS  demo-restart opens
+PASS  Lumi accepts keyboard focus
+PASS  A dated save loads unchanged from a different working folder and demo exit saves the normal snapshot
+PASS  recovered opens
+PASS  Lumi accepts keyboard focus
+PASS  A truncated primary recovers without replacing the good backup
+PASS  read-only opens
+PASS  Lumi accepts keyboard focus
+PASS  A newer slot permits explicit exit without changing the original bytes
+PASS  exit-retry opens
+PASS  Lumi accepts keyboard focus
+PASS  Actual sharing failures leave the previous record intact
+PASS  Two failed Retry presses and a repeated close do not score the quit again
+PASS  Successful retry writes the one-penalty record and keeps the previous contents in backup
+PASS  after-retry opens
+PASS  Lumi accepts keyboard focus
+PASS  Restart loads exactly one quit penalty
+PASS  autosave-clock opens
+PASS  No autosave file before the configured 300-second boundary
+PASS  The advanced-window-clock fixture writes at the autosave threshold
+PASS  Lumi accepts keyboard focus
+PASS  The timer write occurs before exit
+PASS  autosave-continue opens
+PASS  Lumi accepts keyboard focus
+PASS  Continue unsaved restores the previous pet view
+PASS  Autosave warning can continue while retaining the previous values
+PASS  autosave-close opens
+PASS  Lumi accepts keyboard focus
+PASS  Autosave warning can close while retaining the previous values
+PASS  Close during an autosave warning changes it into an exit request

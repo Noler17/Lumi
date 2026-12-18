@@ -1,0 +1,2 @@
+PASS simulated 30 FPS: awake, interaction, sleep, pause, suspend, demo, snapshot and limits.
+PASS simulated 60 FPS: awake, interaction, sleep, pause, suspend, demo, snapshot and limits.

@@ -1,0 +1,43 @@
+PASS  Backdrop starts focused
+PASS  Lumi opens a visible window
+PASS  Calibration and launch preserve foreground focus
+OBSERVED  Windows DPI 144, work 0 0 2560 1528, client 192 192
+PASS  Windows reports DPI 144
+PASS  A 128-logical-pixel overlay has the expected native dimensions
+PASS  Lumi accepts keyboard focus
+PASS  Round 1 completed and Replay has visible focus
+PASS  Round 2 completed and Replay has visible focus
+Needs: 20 75 80 50
+Screen: Menu
+Screen: Games
+Screen: Tic-Tac-Toe
+X: 0
+O: 3
+X: 8
+O: 4
+X: 1
+O: 2
+X: 5
+O: 6
+Round: Loss
+Needs: 20 72 80 50
+Needs: 20 72 80 50
+Screen: Tic-Tac-Toe
+X: 0
+O: 7
+X: 2
+O: 6
+X: 1
+Round: Win
+Needs: 20 82 80 50
+Needs: 20 82 80 50
+Screen: Games
+Closed after 262 frames.
+PASS  Two boards open, one from the selector and one from Replay
+PASS  Keyboard plays a fresh first cell and occupied squares never repeat a move
+PASS  Lumi plays empty cells only
+PASS  Keyboard plays a fresh first cell and occupied squares never repeat a move
+PASS  Lumi plays empty cells only
+PASS  Both rounds score once and Back from a result causes no penalty
+PASS  Alt+F4 exits with code zero from the selector
+
